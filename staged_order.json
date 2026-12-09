@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "color": "DW",
+    "sku": "B06SR",
+    "qty": 1,
+    "details": "B06SR",
+    "fileId": "manual",
+    "boxes": []
+  },
+  {
+    "id": 2,
+    "color": "DW",
+    "sku": "Dummy Door 1242",
+    "qty": 1,
+    "details": "Dummy Door 1242",
+    "fileId": "manual",
+    "boxes": []
+  },
+  {
+    "id": 3,
+    "color": "DW",
+    "sku": "AC-CMAB",
+    "qty": 1,
+    "details": "Angle Molding",
+    "fileId": "manual",
+    "boxes": []
+  },
+  {
+    "id": 4,
+    "color": "DW",
+    "sku": "AC-F3 96",
+    "qty": 1,
+    "details": "Tall Filler 3\" X 96\"",
+    "fileId": "manual",
+    "boxes": []
+  },
+  {
+    "id": 5,
+    "color": "DW",
+    "sku": "AC-OCM36",
+    "qty": 1,
+    "details": "Outside Comer Molding 36\"",
+    "fileId": "manual",
+    "boxes": []
+  }
+]
